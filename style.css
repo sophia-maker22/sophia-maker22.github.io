@@ -1,0 +1,36 @@
+.pandapic{
+	width: 100%;
+}
+
+.catpic{
+	width:105%;
+	height: 458px;
+}
+
+.protostitlos{
+	font-family: "cursive";
+	text-align: center;
+	font-size: 63px;
+	color: #33514B;
+}
+.titlos{
+	font-size: 83px;
+	font-weight: 900;
+	color: #6c0835;
+}
+body{
+	background-color: #fbe2d0;
+}
+.Mymusicclass{
+	font-weight: 100;
+	font-size: 60px;
+	text-align: center;
+	color: #002C5E;
+	font-family: "serif";
+	text-decoration: underline;
+
+
+}
+div{
+	margin-bottom: 40px;
+}
